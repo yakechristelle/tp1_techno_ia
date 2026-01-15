@@ -1,0 +1,7 @@
+data:
+  train_path: data/raw/clients.csv
+  model_path: models/model.pkl
+
+model:
+  type: RandomForest
+  n_estimators: 100
