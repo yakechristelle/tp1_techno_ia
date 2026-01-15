@@ -1,0 +1,29 @@
+data:
+  raw_train_path: data/raw/train_svm.csv
+  raw_predict_path: data/raw/train_predict_svm.csv
+  processed_train_x: data/processed/X_train.csv
+  processed_train_y: data/processed/y_train.csv
+  predictions_path: data/processed/predictions.csv
+
+preprocess:
+  target_column: defaut
+  numeric_features:
+    - age
+    - revenu_mensuel
+    - anciennete_emploi
+    - score_credit
+    - montant_credit
+    - duree_credit
+    - nb_retards
+  categorical_features: []
+  test_size: 0.2
+  random_state: 42
+
+model:
+  kernel: rbf
+  C: 1.0
+  gamma: scale
+  probability: true
+
+paths:
+  model_path: models/svm_model.joblib
