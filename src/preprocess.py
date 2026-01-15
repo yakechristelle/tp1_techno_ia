@@ -1,7 +1,7 @@
 import pandas as pd
 import yaml
 
-# Chargement de la configuration
+# Chargement des configurations
 with open("config.yaml", "r") as f:
     config = yaml.safe_load(f)
     
